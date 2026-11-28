@@ -70,3 +70,37 @@ Cần có file `models/eye_cnn_v3.keras` trước khi chạy.
 - Sử dụng trên Windows và cần webcam hoạt động.
 - Không đóng cửa sổ CMD trong khi đang sử dụng Dashboard.
 - Đây là phần mềm nghiên cứu và demo đồ án, chưa được kiểm chứng để thay thế các thiết bị an toàn khi lái xe thực tế.
+
+## Quick Start on Windows
+
+Start the application without evidence capture:
+
+    .\start_demo.bat
+
+Start with evidence capture after obtaining consent:
+
+    .\start_full.bat
+
+## System Validation
+
+    .\check_environment.bat
+    .\check_system.bat
+    python check_camera.py
+
+## Technical Documentation
+
+- [System Architecture](docs/ARCHITECTURE.md)
+- [Database Documentation](docs/DATABASE.md)
+- [API Documentation](docs/API.md)
+- [Testing Guide](TESTING.md)
+- [Troubleshooting](TROUBLESHOOTING.md)
+- [Security and Privacy](SECURITY.md)
+
+## Continuous Integration
+
+Python syntax is automatically validated using GitHub Actions.
+
+## Safety Notice
+
+DriveGuard AI is an academic prototype.
+Perform camera tests while stationary and protect driver privacy.
