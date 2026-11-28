@@ -71,3 +71,20 @@ gps_logs/
 *.bak
 *.sqlite
 *.sqlite3
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Local camera recordings
+recordings/
+screenshots/
+captures/
+
+# SQLite temporary files
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
