@@ -154,3 +154,499 @@
         width: 100%;
     }
 }
+
+
+
+/* Hai thẻ tự giãn theo cột */
+.driver-bottom-grid > .dg-location-card,
+.driver-bottom-grid > .driver-profile-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
+}
+
+/* Khung cha phải cho phép giãn rộng */
+.driver-bottom-grid {
+    grid-column: 1 / -1 !important;
+}
+
+/* Màn hình nhỏ */
+@media (max-width: 900px) {
+    .driver-bottom-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+/* =========================
+   GRID: VỊ TRÍ + HỒ SƠ
+========================= */
+.driver-bottom-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: start;
+    margin-top: 20px;
+}
+
+/* =========================
+   KHỐI VỊ TRÍ
+========================= */
+.dg-location-card {
+    background: linear-gradient(180deg, rgba(10, 27, 58, 0.98), rgba(8, 20, 44, 0.98));
+    border: 1px solid rgba(68, 142, 255, 0.18);
+    border-radius: 22px;
+    padding: 20px;
+    color: #eaf2ff;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.25);
+}
+
+.dg-location-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.dg-location-header h3 {
+    margin: 0;
+    font-size: 22px;
+    color: #fff;
+}
+
+.dg-location-header p {
+    margin: 6px 0 0;
+    font-size: 14px;
+    color: #94add5;
+}
+
+.dg-location-badge {
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(255, 193, 7, 0.12);
+    color: #ffd666;
+    border: 1px solid rgba(255, 193, 7, 0.28);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.driver-map {
+    width: 100%;
+    height: 340px;
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 16px;
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+.driver-location-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.driver-location-info-item {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 16px;
+    padding: 14px;
+}
+
+.driver-location-info-item .label {
+    display: block;
+    color: #89a4cf;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.driver-location-info-item strong {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* =========================
+   HỒ SƠ TÀI XẾ
+========================= */
+.driver-profile-card {
+    background: linear-gradient(180deg, rgba(10, 27, 58, 0.98), rgba(8, 20, 44, 0.98));
+    border: 1px solid rgba(68, 142, 255, 0.18);
+    border-radius: 22px;
+    padding: 20px;
+    color: #eaf2ff;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.25);
+}
+
+.driver-profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.driver-profile-header h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.driver-profile-header p {
+    margin: 6px 0 0;
+    font-size: 14px;
+    color: #94add5;
+}
+
+.driver-badge {
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.driver-badge.active {
+    background: rgba(27, 207, 118, 0.14);
+    color: #43e08a;
+    border: 1px solid rgba(67, 224, 138, 0.30);
+}
+
+.driver-profile-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+    padding: 14px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.driver-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #11c7ff, #2b6cff);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.driver-profile-main h4 {
+    margin: 0;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.driver-profile-main p {
+    margin: 6px 0 0;
+    color: #95aed6;
+    font-size: 14px;
+}
+
+.driver-profile-list {
+    display: grid;
+    gap: 12px;
+}
+
+.driver-profile-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.driver-profile-item .label {
+    color: #89a4cf;
+    font-size: 14px;
+}
+
+.driver-profile-item .value {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: right;
+}
+
+.driver-profile-item .value.online {
+    color: #3fe48f;
+}
+
+.driver-profile-note {
+    margin-top: 16px;
+    padding: 14px;
+    border-radius: 14px;
+    background: rgba(0, 185, 255, 0.06);
+    border: 1px solid rgba(0, 185, 255, 0.14);
+    color: #a7c0e7;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+@media (max-width: 1200px) {
+    .driver-bottom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .driver-location-info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   DRIVEGUARD AI - BALANCED DASHBOARD
+   GPS + DRIVER PROFILE
+======================================== */
+
+/* Chia đều hai cột */
+.driver-bottom-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 22px !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    margin: 20px 0 !important;
+    padding: 0 !important;
+
+    align-items: stretch !important;
+    box-sizing: border-box !important;
+}
+
+/* Hai card thẳng hàng, cao bằng nhau */
+.driver-bottom-grid > .dg-location-card,
+.driver-bottom-grid > .driver-profile-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+
+    height: 100% !important;
+    margin: 0 !important;
+
+    padding: 22px !important;
+    border-radius: 22px !important;
+    box-sizing: border-box !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Card GPS */
+.driver-bottom-grid .dg-location-header {
+    margin-bottom: 18px !important;
+}
+
+.driver-bottom-grid #driverMap {
+    width: 100% !important;
+    height: 340px !important;
+    min-height: 340px !important;
+    flex-shrink: 0 !important;
+    border-radius: 14px !important;
+}
+
+/* Các thông số GPS */
+.driver-bottom-grid .dg-location-grid,
+.driver-bottom-grid .driver-location-info-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+    margin-top: 16px !important;
+}
+
+/* Card hồ sơ */
+.driver-bottom-grid .driver-profile-header {
+    display: flex !important;
+    align-items: flex-start !important;
+    justify-content: space-between !important;
+    gap: 14px !important;
+    margin-bottom: 18px !important;
+}
+
+.driver-bottom-grid .driver-profile-header h3 {
+    font-size: 22px !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+}
+
+.driver-bottom-grid .driver-profile-header p {
+    margin-top: 8px !important;
+    line-height: 1.5 !important;
+}
+
+/* Danh sách hồ sơ chiếm không gian còn lại */
+.driver-bottom-grid .driver-profile-list {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+    flex: 1 !important;
+}
+
+.driver-bottom-grid .driver-profile-item {
+    min-height: 46px !important;
+    box-sizing: border-box !important;
+}
+
+/* Chú thích hồ sơ nằm cuối card */
+.driver-bottom-grid .driver-profile-note {
+    margin-top: auto !important;
+}
+
+/* Màn hình nhỏ: xếp dọc */
+@media (max-width: 1100px) {
+    .driver-bottom-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .driver-bottom-grid > .dg-location-card,
+    .driver-bottom-grid > .driver-profile-card {
+        height: auto !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .driver-bottom-grid {
+        gap: 16px !important;
+    }
+
+    .driver-bottom-grid > .dg-location-card,
+    .driver-bottom-grid > .driver-profile-card {
+        padding: 16px !important;
+    }
+
+    .driver-bottom-grid #driverMap {
+        height: 280px !important;
+        min-height: 280px !important;
+    }
+
+    .driver-bottom-grid .dg-location-grid,
+    .driver-bottom-grid .driver-location-info-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+}
+
+/* =====================================
+   DRIVER PROFILE EDIT
+===================================== */
+
+.driver-edit-btn {
+    border: 1px solid #1c91b5;
+    background: #09344b;
+    color: #54e1f6;
+    border-radius: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.driver-edit-btn:hover {
+    background: #11506b;
+}
+
+.driver-profile-modal[hidden] {
+    display: none !important;
+}
+
+.driver-profile-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(0, 0, 0, 0.75);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.driver-profile-dialog {
+    background: #101c30;
+    color: #ffffff;
+    border: 1px solid #294360;
+    border-radius: 20px;
+    padding: 25px;
+    width: min(100%, 560px);
+    max-height: 90vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.driver-profile-dialog h3 {
+    margin: 0 0 20px;
+    font-size: 22px;
+}
+
+.driver-profile-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.driver-profile-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    color: #9fb9df;
+    font-size: 13px;
+}
+
+.driver-profile-form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #2d4360;
+    background: #091629;
+    color: white;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+.driver-profile-form input:focus {
+    outline: 2px solid #22c9ea;
+    outline-offset: 1px;
+}
+
+.driver-profile-form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.driver-profile-form-actions button {
+    border: 0;
+    border-radius: 9px;
+    padding: 12px 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.driver-cancel-btn {
+    background: #25344c;
+    color: #ffffff;
+}
+
+.driver-save-btn {
+    background: #23c9e5;
+    color: #071629;
+}
+
+@media (max-width: 600px) {
+    .driver-profile-form {
+        grid-template-columns: 1fr;
+    }
+
+    .driver-profile-form-actions {
+        flex-direction: column-reverse;
+    }
+}

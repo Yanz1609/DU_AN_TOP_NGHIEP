@@ -29,7 +29,7 @@
 ></script>
 
 </head>
-
+<script src="{{ url_for('static', filename='js/driver-profile.js') }}"></script>
 <body>
 <div class="app">
 
@@ -209,107 +209,7 @@
 <!-- ====================================== -->
 <!-- DRIVEGUARD AI - DRIVER GPS LOCATION -->
 <!-- ====================================== -->
-
-      <section class="dg-location-card" id="driverLocationSection">
-
-          <div class="dg-location-header">
-              <div>
-                  <h3 class="dg-location-title">
-                      📍 Vị trí tài xế trực tiếp
-                  </h3>
-
-                  <p class="dg-location-subtitle">
-                      Theo dõi vị trí thiết bị khi camera hoạt động
-                  </p>
-              </div>
-
-              <span
-                  id="driverGpsStatus"
-                  class="dg-gps-status"
-              >
-                  CHƯA BẬT GPS
-              </span>
-          </div>
-
-          <!-- Ban do -->
-          <div id="driverMap"></div>
-
-          <!-- Thong tin toa do -->
-          <div class="dg-location-grid">
-
-              <div class="dg-location-item">
-                  <span class="dg-location-label">
-                      Vĩ độ (Latitude)
-                  </span>
-
-                  <span
-                      id="driverLatitude"
-                      class="dg-location-value"
-                  >
-                      --
-                  </span>
-              </div>
-
-              <div class="dg-location-item">
-                  <span class="dg-location-label">
-                      Kinh độ (Longitude)
-                  </span>
-
-                  <span
-                      id="driverLongitude"
-                      class="dg-location-value"
-                  >
-                      --
-                  </span>
-              </div>
-
-              <div class="dg-location-item">
-                  <span class="dg-location-label">
-                      Độ chính xác ước tính
-                  </span>
-
-                  <span
-                      id="driverAccuracy"
-                      class="dg-location-value"
-                  >
-                      --
-                  </span>
-              </div>
-
-              <div class="dg-location-item">
-                  <span class="dg-location-label">
-                      Cập nhật lần cuối
-                  </span>
-
-                  <span
-                      id="driverLocationTime"
-                      class="dg-location-value"
-                  >
-                      --
-                  </span>
-              </div>
-
-          </div>
-
-          <div class="dg-location-actions">
-              <button
-                  type="button"
-                  class="dg-location-btn"
-                  id="openDriverMap"
-                  onclick="openDriverLocation()"
-                  disabled
-              >
-                  📍 Xem trên Google Maps
-              </button>
-          </div>
-
-          <p class="dg-location-note">
-              Vị trí được lấy từ thiết bị đang mở Dashboard,
-              cần sự cho phép của người dùng.
-              Hệ thống không lưu lịch sử vị trí.
-          </p>
-
-      </section>
+      
 
       </div><!-- camera-location-column -->
 
@@ -394,6 +294,110 @@
 
       </article>
     </section>
+
+    <!-- =========== GPS + HỒ SƠ: FULL WIDTH =========== -->
+    <section class="driver-bottom-grid">
+
+    <!-- =========================
+         VỊ TRÍ TÀI XẾ TRỰC TIẾP
+    ========================== -->
+    <section class="dg-location-card" id="driverLocationSection">
+        <div class="dg-location-header">
+            <div>
+                <h3>📍 Vị trí tài xế trực tiếp</h3>
+                <p>Theo dõi vị trí thiết bị khi camera hoạt động</p>
+            </div>
+            <span class="dg-location-badge" id="gpsStatusBadge">CHỜ GPS</span>
+        </div>
+
+        <div id="driverMap" class="driver-map"></div>
+
+        <div class="driver-location-info-grid">
+            <div class="driver-location-info-item">
+                <span class="label">Vĩ độ (Latitude)</span>
+                <strong id="latitudeValue">--</strong>
+            </div>
+
+            <div class="driver-location-info-item">
+                <span class="label">Kinh độ (Longitude)</span>
+                <strong id="longitudeValue">--</strong>
+            </div>
+
+            <div class="driver-location-info-item">
+                <span class="label">Sai số ước tính</span>
+                <strong id="accuracyValue">--</strong>
+            </div>
+
+            <div class="driver-location-info-item">
+                <span class="label">Thời gian cập nhật</span>
+                <strong id="gpsTimeValue">--</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         HỒ SƠ TÀI XẾ
+    ========================== -->
+    <aside class="driver-profile-card" id="driverProfileCard">
+        <div class="driver-profile-header">
+            <div>
+                <h3>👤 Hồ sơ tài xế</h3>
+                <p>Thông tin cơ bản người đang được giám sát</p>
+            </div>
+            <span class="driver-badge active">Đang hoạt động</span>
+        </div>
+
+        <div class="driver-profile-top">
+            <div class="driver-avatar">TX</div>
+            <div class="driver-profile-main">
+                <h4 id="driverName">Nguyễn Văn A</h4>
+                <p id="driverCode">Mã tài xế: TX001</p>
+            </div>
+        </div>
+
+        <div class="driver-profile-list">
+            <div class="driver-profile-item">
+                <span class="label">Giới tính</span>
+                <span class="value" id="driverGender">Nam</span>
+            </div>
+
+            <div class="driver-profile-item">
+                <span class="label">Năm sinh</span>
+                <span class="value" id="driverBirth">2003</span>
+            </div>
+
+            <div class="driver-profile-item">
+                <span class="label">Số điện thoại</span>
+                <span class="value" id="driverPhone">0901 234 567</span>
+            </div>
+
+            <div class="driver-profile-item">
+                <span class="label">GPLX</span>
+                <span class="value" id="driverLicense">B2</span>
+            </div>
+
+            <div class="driver-profile-item">
+                <span class="label">Biển số xe</span>
+                <span class="value" id="driverPlate">43A-123.45</span>
+            </div>
+
+            <div class="driver-profile-item">
+                <span class="label">Tuyến hoạt động</span>
+                <span class="value" id="driverRoute">Đà Nẵng - Hội An</span>
+            </div>
+
+            <div class="driver-profile-item">
+                <span class="label">Trạng thái</span>
+                <span class="value online" id="driverStatusText">Sẵn sàng</span>
+            </div>
+        </div>
+
+        <div class="driver-profile-note">
+            <strong>Ghi chú:</strong> Hồ sơ có thể đổi sang dữ liệu thật từ database/API khi cần.
+        </div>
+    </aside>
+
+</section>
 
     <!-- ================= BIỂU ĐỒ ================= -->
     <section class="panel"
